@@ -81,7 +81,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute);font-si
 <ul class="chips" aria-label="Core tools"><li>Cypress</li><li>Playwright</li><li>JavaScript</li><li>Postman</li><li>REST APIs</li><li>PostgreSQL / SQL</li><li>JIRA</li><li>TestRail</li><li>Git</li><li>Jenkins</li></ul>
 <div class="facts">
 <div><b>4+ yrs</b><span>QA experience, 2 companies</span></div>
-<div><b>50+</b><span>Successfull releases delivered</span></div>
+<div><b>50+</b><span>Successful releases delivered</span></div>
 <div><b>100+</b><span>API scenarios validated per role</span></div>
 <div><b>5</b><span>QA engineers led and mentored</span></div>
 </div>
@@ -92,32 +92,28 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute);font-si
 <p class="sub">Automation frameworks I designed and built end to end: reusable page objects, built-in failure diagnostics and CI pipelines. They run against public demo sites, not client products.</p>
 <div class="proj">
 <article class="card">
-<span class="tag">Playwright · JavaScript</span>
-<h3 style="font-size:1.3rem;margin:10px 0 4px">Playwright Shopping Project</h3>
-<p>A framework that automates the critical customer journey of an e-commerce app, from sign-up to a completed purchase, and is built so a failure can be diagnosed without re-running it.</p>
-<div class="facts" style="margin:14px 0 0;grid-template-columns:repeat(3,1fr)"><div><b>6</b><span>page objects</span></div><div><b>5</b><span>workflow specs</span></div><div><b>2</b><span>CI setups</span></div></div>
+<span class="tag">Main project · Playwright · JavaScript</span>
+<h3 style="font-size:1.3rem;margin:10px 0 4px">Apex Trust Bank automation framework</h3>
+<p>End-to-end UI automation for a demo banking application, built on the Page Object Model with centralised locators, external test data and a reusable authentication fixture.</p>
+<div class="facts" style="margin:14px 0 0;grid-template-columns:repeat(3,1fr)"><div><b>8</b><span>page classes</span></div><div><b>10</b><span>spec files</span></div><div><b>2</b><span>CI setups</span></div></div>
 <p class="k">What it covers</p>
-<p>Registration, login, product filtering, add to cart, checkout and a full end-to-end purchase flow. The repo also lists order-related validation and API testing.</p>
-<p class="k">Design approach</p>
-<p>Page interactions and locators live in dedicated page classes (login, registration, dashboard, cart, checkout, order history), so spec files read as business flows and a UI change is fixed in one place.</p>
+<p>Login, account summary, card controls, beneficiaries and fund transfers, loan applications and EMI calculation, support tickets with file upload, and profile and password updates.</p>
+<p class="k">Negative and data-driven testing</p>
+<p>Invalid inputs, wrong current password, short passwords and mismatched confirmation, driven from separate test data files.</p>
 <p class="k">Debugging and reporting</p>
-<p>Screenshots on failure, trace collection, video on first retry, and the Playwright HTML report, so a failed run can be diagnosed without re-running it.</p>
+<p>Playwright HTML report, with screenshots and traces kept for failed tests.</p>
 <p class="k">CI/CD</p>
-<p>A GitHub Actions workflow folder and a Jenkinsfile are included in the repo.</p>
-<p style="margin-top:16px"><a class="btn p" href="https://github.com/SQA-Usman/Playwright-Shopping-Project" rel="noopener">View repository</a></p>
+<p>A Jenkins pipeline runs the suite and publishes the report, triggered by a GitHub webhook through ngrok. A GitHub Actions workflow runs on pushes and pull requests.</p>
+<p style="margin-top:16px"><a class="btn p" href="https://github.com/SQA-Usman/Apex-trust-bank-Playwright-automation" rel="noopener">View repository</a> <a class="btn" href="https://playwrightpad.com/sandbox/banking" rel="noopener">Application under test</a></p>
 </article>
 <div>
-<div class="card"><h3>How a test run works</h3>
-<ol class="flow" style="margin-top:10px">
-<li><b>Specs</b><span>5 workflow specs</span></li>
-<li><b>Page objects</b><span>6 page classes</span></li>
-<li><b>Playwright</b><span>Chromium project</span></li>
-<li><b>Artifacts</b><span>Screenshot, trace, video</span></li>
-<li><b>CI</b><span>GitHub Actions, Jenkins</span></li></ol>
-<p class="k">Journeys automated</p>
-<ul class="chips"><li>Sign up</li><li>Login</li><li>Product filter</li><li>Add to cart</li><li>Checkout</li><li>End-to-end purchase</li></ul>
-<p class="k">Failure evidence captured</p>
-<p>A failed run leaves a screenshot, a trace you can step through, and a video on first retry, all linked from one HTML report.</p></div>
+<div class="card"><h3>From commit to report</h3>
+<ol class="flow" style="margin-top:10px"><li><b>Feature branch</b><span>Commit and push</span></li><li><b>Pull request</b><span>Merge into main</span></li><li><b>Webhook</b><span>Notifies Jenkins</span></li><li><b>Test run</b><span>Chromium, headless</span></li><li><b>Report</b><span>HTML report archived</span></li></ol>
+<p class="k">Banking workflows</p>
+<ul class="chips"><li>Login</li><li>Accounts</li><li>Cards</li><li>Transfers</li><li>Loans</li><li>Support</li><li>Preferences</li></ul></div>
+<div class="card" style="margin-top:14px"><h3>Playwright Shopping Project</h3>
+<p>E-commerce journeys from sign-up to completed purchase, with page objects, failure screenshots, traces and video, plus GitHub Actions and a Jenkinsfile.</p>
+<p style="margin-top:10px"><a href="https://github.com/SQA-Usman/Playwright-Shopping-Project" rel="noopener">View repository</a></p></div>
 <div class="card" style="margin-top:14px"><h3>Cypress projects</h3>
 <p>End-to-end flows with Cypress against public demo sites.</p>
 <p style="margin-top:10px"><a href="https://github.com/SQA-Usman/Cypress---Automation-Exercise" rel="noopener">Cypress – Automation Exercise</a> (checkout flows)<br>
@@ -133,7 +129,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute);font-si
 
 <section id="docs"><div class="w">
 <h2>QA documentation samples</h2>
-<p class="sub">How I write test cases and defect reports. Both use the e-commerce flows from my demo project.</p>
+<p class="sub">How I write test cases and defect reports. Both use the e-commerce flows from my Playwright Shopping Project.</p>
 <p class="lbl">Sample artifacts for a public demo project, not client work. They show how I structure test cases and write defect reports.</p>
 <div class="two">
 <article class="card"><h3>Test case and coverage matrix</h3>
